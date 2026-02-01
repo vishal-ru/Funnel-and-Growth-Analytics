@@ -1,0 +1,12 @@
+# Models
+*.pkl
+*.joblib
+Models/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+.env
